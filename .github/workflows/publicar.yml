@@ -1,0 +1,28 @@
+name: Publicar versão
+
+on:
+  push:
+    branches: [main]
+    paths: [versao.json, MeuAvatar.apk]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler versão
+        id: v
+        run: |
+          echo "versao=$(jq -r .versao versao.json)" >> "$GITHUB_OUTPUT"
+          jq -r .notas versao.json > notas.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.versao }}
+          name: Meu Avatar ${{ steps.v.outputs.versao }}
+          body_path: notas.txt
+          files: MeuAvatar.apk
+          make_latest: true
