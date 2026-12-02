@@ -1,4 +1,4 @@
 {
-  "versao": "1.0.8",
-  "notas": "Novo: Ajustes → Recomeçar → \"Começar do zero hoje\" apaga os testes e mantém seus dados, prêmios e chave. Botão Salvar dos Ajustes agora fica fixo no rodapé."
+  "versao": "1.0.9",
+  "notas": "Dieta começa hoje: dias antes da data de início não têm nota, bronca nem sequência. Prêmios contam a partir do peso do primeiro dia. Data de início editável em Ajustes."
 }
