@@ -1,4 +1,4 @@
 {
-  "versao": "1.0.7",
-  "notas": "Nota do dia de 0 a 100 com medalhas (toque num dia da semana para ver o detalhe). Prêmios a cada 10 kg perdidos e meta master. Avatar redesenhado com anatomia, luz e sombra."
+  "versao": "1.0.8",
+  "notas": "Novo: Ajustes → Recomeçar → \"Começar do zero hoje\" apaga os testes e mantém seus dados, prêmios e chave. Botão Salvar dos Ajustes agora fica fixo no rodapé."
 }
